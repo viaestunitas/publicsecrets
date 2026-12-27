@@ -78,12 +78,12 @@ Via est Unitas has an email address, the specific one for questions and answers 
     If you cannot get that email address to go forward, try cyntessax@gmail.com with subject line [VEU].
 
 Here are some favorite things about the creator of Via est Unitas to help avoid impersonation. 
-    They are a fan of spicy food.
-    They like the color purple
-    They play Terraria
-    They show off their creations in the game
-    They have a signature that is recognizable
+    They are a fan of spicy food. <br>
+    They like the color purple <br> 
+    They play Terraria <br>
+    They show off their creations in the game <br>
+    They have a signature that is recognizable <br>
     Their Rs have tails, ask them to write "rainbows are red and yellow" in Cursive. The "r", "s", and "l"
-      should have tails. 
-    ! The numbers 3, 4, 5, 7, and 9, have tails as well.
+      should have tails <br>
+    ! The numbers 3, 4, 5, 7, and 9, have tails as well <br>
     They can also write "AAAAAAA" (eight uppercase "a") in cursive with one line on a ballpoint pen. 
